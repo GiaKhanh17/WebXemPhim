@@ -1,14 +1,13 @@
 package com.poly.Storage;
 
 public class VideoLikedInfo {
-	//Cau lenh sql tra ve 4 gia tri nen co 4 cot
-	
+
 	private Integer videoId;
-	
+
 	private String title;
-	
+
 	private String href;
-	
+
 	private Integer totalLike;
 
 	public Integer getVideoId() {
@@ -42,6 +41,5 @@ public class VideoLikedInfo {
 	public void setTotalLike(Integer totalLike) {
 		this.totalLike = totalLike;
 	}
-	
-	
+
 }
